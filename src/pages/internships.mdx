@@ -4,6 +4,9 @@ title: Call for Master Internship Proposals
 ---
 import PageHeader from '@components/PageHeader.astro'
 import { Badge } from 'accessible-astro-components'
+import { Notification } from 'accessible-astro-components'
+import { Icon } from 'astro-icon/components'
+import { Accordion, AccordionItem } from 'accessible-astro-components'
 
 <PageHeader
     title="Call for Master Internship Proposals"
@@ -11,28 +14,48 @@ import { Badge } from 'accessible-astro-components'
     bgType="gradient"
   />
 
-We are currently inviting researchers and faculty to submit project proposals for our collaborative training internships program. 
 
-The program will fund five Master’s-level internships (five to six months each) for the 2026-2027 academic year. To promote true cross-collaboration, every funded project must be **jointly supervised** across two different disciplines or institutions. Where possible, we also highly encourage involving an industrial partner. 
+LIGHTFAB's collaborative training internships program funds five Master's-level internships (five to six months each) for the 2026-2027 academic year. To promote true cross-collaboration, every funded project must be **jointly supervised** across two different disciplines or institutions. Where possible, we also highly encourage involving an industrial partner.
 
-*Please note: This current call is strictly for selecting the internship topics. Once a project is approved and funded, supervisors will be responsible for recruiting their own M2 student.*
+<Notification type="warning" variant="accent" role="status">
+  <p><strong>Status - December 2026:</strong> The submission deadline for the 2026 call has now passed. However, new internship proposals can still be submitted on a rolling basis. Do not hesitate to send us your proposal (see instructions below).</p>
+</Notification>
 
-### Eligibility
-* **Target Level:** The proposed research project must be appropriately scoped for a student entering their second year of a Master's program (M2) or an equivalent final-year engineering degree. 
-* **Supervision Requirement:** Proposals must explicitly demonstrate co-supervision between at least two distinct disciplines or institutions. 
 
-### Important Dates
-* <Badge type="success" isPill>Open</Badge> **Call opening:** June 15, 2026
-* **Submission deadline:** October 23, 2026
-* **Announcement of the selection decisions:** October 30, 2026
-* **Start of the internship:** From January 2027
+### Selected Internship Projects of the 2026 call
 
-### How to Submit
-To facilitate the review process, please submit your proposal as a **single, integrated PDF document (2-pages maximum)**.
+*The titles and co-supervisors of the selected projects will be listed here soon.*
 
-Your PDF should clearly outline:
-* **The Research Topic:** A comprehensive description of the scientific project and its objectives.
-* **The Interdisciplinary Approach:** An explanation of how the project bridges your two different fields or institutions, including the specific roles and complementary expertise of each co-supervisor.
-* **Industrial Partnership (Optional):** Details regarding the involvement of any industry partners, if applicable.
+### Submission instructions
 
-**Submit your project proposal** via email to: lightfab-2027@univ-cotedazur.fr
+<Accordion>
+  <AccordionItem
+    title="Important Dates"
+    open
+  >
+    * <Badge type="error" isPill>Close</Badge> ~~**Call opening:** June 15, 2026~~
+    * <Badge type="error" isPill>Passed</Badge> ~~**Submission deadline:** October 23, 2026~~
+    * <Badge type="error" isPill>Done</Badge> ~~**Announcement of selection decisions:** October 30, 2026~~
+    * <Badge type="success" isPill>Open</Badge> Funding for research visits can still be requested on a rolling basis, send us your proposal at any time.
+    * **Start of the internship:** From January 2027
+  </AccordionItem>
+  <AccordionItem
+    title="Elegibility"
+  >
+    * **Target Level:** The proposed research project must be appropriately scoped for a student entering their second year of a Master's program (M2) or an equivalent final-year engineering degree. 
+    * **Supervision Requirement:** Proposals must explicitly demonstrate co-supervision between at least two distinct disciplines or institutions. 
+    * Please note: this call is strictly for selecting the internship topics. Once a project is approved and funded, supervisors will be responsible for recruiting their own M2 student.
+  </AccordionItem>
+  <AccordionItem
+    title="How to Submit"
+  >
+  To facilitate the review process, please submit your proposal as a **single, integrated PDF document (2-pages maximum)**.
+
+  Your PDF should clearly outline:
+  * **The Research Topic:** A comprehensive description of the scientific project and its objectives.
+  * **The Interdisciplinary Approach:** An explanation of how the project bridges your two different fields or institutions, including the specific roles and complementary expertise of each co-supervisor.
+  * **Industrial Partnership (Optional):** Details regarding the involvement of any industry partners, if applicable.
+
+  **Submit your project proposal** via email to: lightfab-2027@univ-cotedazur.fr
+  </AccordionItem>
+</Accordion>
