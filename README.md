@@ -1,6 +1,6 @@
-# LIGHTFAB
+# Lightfab
 
-This is the website of the LIGHTFAB initiative, a thematic semester funded by the [Complex Systems Academy of Excellence](https://univ-cotedazur.fr/recherche-innovation/structures-de-recherche/academies-dexcellence/academie-2/a-propos/lacademie-systemes-complexes) at the [Université Côte d'Azur](https://univ-cotedazur.fr/) in the framework of the IdEx program.
+This is the website of the Lightfab initiative, a thematic semester funded by the [Complex Systems Academy of Excellence](https://univ-cotedazur.fr/recherche-innovation/structures-de-recherche/academies-dexcellence/academie-2/a-propos/lacademie-systemes-complexes) at the [Université Côte d'Azur](https://univ-cotedazur.fr/) in the framework of the IdEx program.
 
 This is built with [Astro](https://astro.build) from the [Accessible Astro Starter](https://accessible-astro.incluud.dev/themes/accessible-astro-starter/) theme.
 
